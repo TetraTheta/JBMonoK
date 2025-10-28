@@ -1,0 +1,6 @@
+line-length = 250
+indent-width = 2
+
+[format]
+quote-style = "single"
+indent-style = "tab"
